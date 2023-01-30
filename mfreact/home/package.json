@@ -2,11 +2,11 @@
   "name": "home",
   "version": "1.0.0",
   "scripts": {
-    "build": "webpack --mode production",
-    "build:dev": "webpack --mode development",
-    "build:start": "cd dist && PORT=3000 npx serve",
-    "start": "webpack serve --open --mode development",
-    "start:live": "webpack serve --open --mode development --live-reload --hot"
+    "build": "node init && webpack --mode production",
+    "build:dev": "node init && webpack --mode development",
+    "build:start": "node init && cd dist && PORT=3000 npx serve",
+    "start": "node init && webpack serve --open --mode development",
+    "start:live": "node init && webpack serve --open --mode development --live-reload --hot"
   },
   "license": "MIT",
   "author": {
